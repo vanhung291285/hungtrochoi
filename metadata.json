@@ -1,0 +1,6 @@
+
+{
+  "name": "Ai là người được chọn",
+  "description": "A random selection game for teachers to pick students, featuring a space theme and spinning animation.",
+  "requestFramePermissions": ["camera"]
+}
